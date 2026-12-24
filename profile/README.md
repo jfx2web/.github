@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/logo.svg" alt="jfx2web" width="130"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/logo.png" alt="jfx2web" width="130"></p>
 
 # jfx2web
 
