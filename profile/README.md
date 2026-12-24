@@ -35,7 +35,7 @@ Live.mount("app", new VBox(12, name, hello, greeting));
 
 - **your app to run unchanged.** You change the imports and write a new start, and some screens need more work than that.
 - **all of JavaFX.** We do not aim for that. 3D, FXML, and Swing inside JavaFX are not there today.
-- **a finished product.** This is version 0.1, from December 2026. It is not on Maven Central yet, names can still change, and we have tested it only in Chrome.
+- **a finished product.** This is version 0.1, from December 2026. There are snapshots on Maven Central, no release yet. The class names will move to JavaFX's own `javafx.*`. We have tested it only in Chrome.
 
 It is a good fit if you have a JavaFX app and want some of its screens on the web, or if you want to write a small web app and JavaFX is what you know. If you need the same application on every platform from one code base, look at [WebFX](https://webfx.dev).
 
