@@ -110,6 +110,7 @@ The longer story, with an example for every one of these, is on the page of [jav
 - [jfx2web](https://github.com/jfx2web/jfx2web): the core. Nodes, layout, events and animation, [what you need to write a component of your own](https://github.com/jfx2web/jfx2web/blob/main/docs/write-a-component.md), and the engine that prints JavaFX CSS for the browser.
 - [components](https://github.com/jfx2web/components): controls, tables, graphics, charts, media and the modena theme, with their checks. An app needs this one dependency.
 - [demos](https://github.com/jfx2web/demos): small pages to copy from, and a component written outside the library.
+- [ensemble](https://github.com/jfx2web/ensemble): builds the demo site's Ensemble from JavaFX's own samples, all in Java.
 - [jfx2web.github.io](https://github.com/jfx2web/jfx2web.github.io): the demo pages.
 
 Our code is under the Apache License 2.0. Three parts keep JavaFX's own licence, the GPL 2 with the Classpath exception: the CSS engine, the modena theme, and one file with a colour grid. You can link them into a program under any licence.
