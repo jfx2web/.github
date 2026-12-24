@@ -10,7 +10,7 @@ If you know JavaFX, you know most of this already: the same names, the same prop
 
 <p align="center"><a href="https://jfx2web.github.io/ensemble/"><img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/ensemble.png" alt="Nine samples of JavaFX's demo app Ensemble, running in Chrome: a stopwatch, a puzzle, a picture shelf, three charts, a calculator, a digital clock and coloured circles" width="820"></a></p>
 
-These are samples from Ensemble, the demo app of JavaFX itself. They run in Chrome here. We changed only their imports and the way they find their files.
+These are samples from Ensemble, the demo app of JavaFX itself. They run in Chrome here, each with its Java source beside it. We changed only their imports and the way they find their files.
 
 ```java
 var name = new TextField();
@@ -77,7 +77,7 @@ All figures are from 24 December 2026.
 - **Long lists:** a list with 100,000 rows opens in about 0.15 seconds. Only 18 row elements are in the page, and they are used again while you scroll.
 - **The look:** we wrote modena's rules once in Java, and print them for the browser and for JavaFX. Real JavaFX draws its controls with our rules, and we compare the pictures with its own modena. 104 of 104 are identical in every pixel. In the browser the pictures are close and not identical, because it draws text and edges in its own way.
 - **Behaviour:** 623 checks run in Chrome, with mouse and keyboard, and all pass.
-- **Ensemble:** it has 136 samples. 129 of them compile with only their imports and file lookups changed, and all 129 run in Chrome without an error. 122 also look right. We judged that by eye, picture beside picture, and we have not used every sample in every way yet. The other seven run, but still look different from JavaFX. The seven samples that do not compile are for 3D, FXML and Swing.
+- **Ensemble:** it has 136 samples. 129 of them compile with only their imports and file lookups changed, and all 129 run in Chrome without an error. 122 also look right. We judged that by eye, picture beside picture, and we have not used every sample in every way yet. The other seven looked different from JavaFX. 128 are on the demo site; we left one out because it shows a company's logo. The seven samples that do not compile are for 3D, FXML and Swing.
 
 ## Why it is small on purpose
 
