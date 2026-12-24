@@ -10,7 +10,7 @@ If you know JavaFX, you know most of this already: the same names, the same prop
 
 <p align="center"><a href="https://jfx2web.github.io/ensemble/"><img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/ensemble.png" alt="Nine samples of JavaFX's demo app Ensemble, running in Chrome: a stopwatch, a puzzle, a picture shelf, three charts, a calculator, a digital clock and coloured circles" width="820"></a></p>
 
-These are samples from Ensemble, the demo app of JavaFX itself. They run in Chrome here. We changed only their imports.
+These are samples from Ensemble, the demo app of JavaFX itself. They run in Chrome here. We changed only their imports and the way they find their files.
 
 ```java
 var name = new TextField();
@@ -76,8 +76,8 @@ All figures are from 24 December 2026.
 - **Size:** a small hello page is 96 KB of compressed JavaScript. The page with the controls above is 128 KB. Both include the parts of `javafx.base` that they use.
 - **Long lists:** a list with 100,000 rows opens in about 0.15 seconds. Only 18 row elements are in the page, and they are used again while you scroll.
 - **The look:** we wrote modena's rules once in Java, and print them for the browser and for JavaFX. Real JavaFX draws its controls with our rules, and we compare the pictures with its own modena. 104 of 104 are identical in every pixel. In the browser the pictures are close and not identical, because it draws text and edges in its own way.
-- **Behaviour:** 605 checks run in Chrome, with mouse and keyboard, and all pass.
-- **Ensemble:** it has 136 samples. 129 of them compile with only their imports changed, and all 129 run in Chrome without an error. 122 also look right. We judged that by eye, picture beside picture, and we have not used every sample in every way yet. The other seven run, but still look different from JavaFX. The seven samples that do not compile are for 3D, FXML and Swing.
+- **Behaviour:** 623 checks run in Chrome, with mouse and keyboard, and all pass.
+- **Ensemble:** it has 136 samples. 129 of them compile with only their imports and file lookups changed, and all 129 run in Chrome without an error. 122 also look right. We judged that by eye, picture beside picture, and we have not used every sample in every way yet. The other seven run, but still look different from JavaFX. The seven samples that do not compile are for 3D, FXML and Swing.
 
 ## Why it is small on purpose
 
@@ -107,8 +107,11 @@ The longer story, with an example for every one of these, is on the page of [jav
 
 ## Repositories
 
-- [jfx2web](https://github.com/jfx2web/jfx2web): the components, the demos and the checks. Apache License 2.0, except one file from OpenJFX.
-- [luvsfx](https://github.com/jfx2web/luvsfx): modena, written once in Java for JavaFX and for the browser. It is converted from JavaFX's theme and keeps its licence, GPL 2 with the Classpath exception.
+- [jfx2web](https://github.com/jfx2web/jfx2web): the core. Nodes, layout, events and animation, [what you need to write a component of your own](https://github.com/jfx2web/jfx2web/blob/main/docs/write-a-component.md), and the engine that prints JavaFX CSS for the browser.
+- [components](https://github.com/jfx2web/components): controls, tables, graphics, charts, media and the modena theme, with their checks. An app needs this one dependency.
+- [demos](https://github.com/jfx2web/demos): small pages to copy from, and a component written outside the library.
 - [jfx2web.github.io](https://github.com/jfx2web/jfx2web.github.io): the demo pages.
+
+Our code is under the Apache License 2.0. Three parts keep JavaFX's own licence, the GPL 2 with the Classpath exception: the CSS engine, the modena theme, and one file with a colour grid. You can link them into a program under any licence.
 
 This is an independent project. It is not affiliated with Oracle, OpenJFX, WebFX or TeaVM. Java and JavaFX are trademarks of Oracle.
