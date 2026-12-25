@@ -15,13 +15,13 @@ jfx2web gives JavaFX's components and look to web pages. You write Java with Jav
 - **Is it GWT, WebAssembly, CheerpJ or WebFX?** No. There is no JVM in the page, and the controls are not painted on a canvas. It is TeaVM, and [luvml](https://github.com/luvml/luvml), a small Java library that writes HTML.
 - **What is in the page?** Real HTML. A button is an HTML button and a label is text. You can select it, find it with Ctrl+F, and search engines that run JavaScript can read it.
 - **Can it be mixed with other code?** Yes. jfx2web fills one element of a page. The rest can be normal HTML, Vue or anything else. [This page](https://jfx2web.github.io/mixed/) has HTML from the server, a Vue template, a reactive view and JavaFX controls, all written in Java.
-- **Do the sources of an app change?** A few lines today, nearly all of them imports. The next version keeps an app's `javafx.*` imports as they are; in a trial all 128 samples ran with their sources untouched.
-- **Is it all of JavaFX?** No, and that is not the goal. It covers the look and the API of the part that apps use. What it lacks, the compiler reports.
+- **Do the sources of an app change?** No. An app keeps its `javafx.*` imports. In Maven it takes jfx2web instead of OpenJFX.
+- **Is it all of JavaFX?** No, and that is not the goal. It covers the look and the API of the part that apps use. What is missing is marked: the compiler names the line, and the call says so.
 - **Is it finished?** No. It is version 0.1, with snapshots on Maven Central and no release yet. It is tested only in Chrome. There is no 3D and no FXML.
 
 ## Small and fast
 
-- **[Hello world with a button](https://jfx2web.github.io/demos/hello-button.html):** 172 KB, or **63 KB compressed**. It is ready 0.55 seconds after the page is opened. The program itself starts in 85 ms.
+- **[Hello world with a button](https://jfx2web.github.io/demos/hello-button.html):** 195 KB, or **74 KB compressed**. It is ready 0.55 seconds after the page is opened. The program itself starts in 85 ms.
 - **A typical Ensemble sample:** 280 KB, or about 100 KB compressed. It is ready after 0.8 to 1.9 seconds, of which 150 to 300 ms is the start.
 - **Long lists:** a list with 100,000 rows opens in about 0.15 seconds. Only 18 row elements are in the page.
 
@@ -31,7 +31,7 @@ Two things keep it small. The browser does the layout and draws the text, so the
 
 ## Ensemble
 
-Ensemble is JavaFX's own demo app, with 136 samples. **128 of them run** on the demo site, each on its own page with its source. Only their imports and the way they find their files were changed, and the changed lines are marked. Not there: five 3D samples, Swing, FXML, and one that shows a company's logo. A sample that does not fully work says so on its page.
+Ensemble is JavaFX's own demo app, with 136 samples. **128 of them run** on the demo site, each on its own page with its source. The sources are JavaFX's own, with no line changed. Not there: five 3D samples, Swing, FXML, and one that shows a company's logo. A sample that does not fully work says so on its page.
 
 <p align="center"><img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/ensemble-samples.png" alt="Six Ensemble samples in Chrome: tree table, picture shelf, puzzle, digital clock, gauge and pie chart" width="820"></p>
 
@@ -48,7 +48,7 @@ JavaFX's theme modena is written once in Java and printed twice: as CSS for the 
 <img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/gallery-dark.png" alt="The same page drawn from a dark base colour" width="49%">
 </p>
 
-**Other themes, as an experiment:** [AtlantaFX](https://github.com/mkpaz/atlantafx) 3.0.0 is JavaFX CSS, and jfx2web can convert that. 85 % of a theme's declarations are translated today, without code written for it. Some controls are not right yet, for example the radio buttons. This is a first try.
+**Other themes, as an experiment:** [AtlantaFX](https://github.com/mkpaz/atlantafx) 3.0.0 is JavaFX CSS, and jfx2web can convert that. 85 % of a theme's declarations are translated today, without code written for it. Some controls are not right yet, for example the radio buttons. [See it here.](https://jfx2web.github.io/atlantafx/)
 
 <p align="center"><img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/atlantafx.png" alt="The same controls in three AtlantaFX themes: Primer Light, Primer Dark and Dracula" width="820"></p>
 
@@ -94,7 +94,7 @@ If you need the same application on every platform from one code base, look at [
 - **[TeaVM](https://github.com/konsoletyper/teavm) and Alexey Andreev.** Without TeaVM there would be no jfx2web.
 - **[OpenJFX](https://openjfx.io).** The design of the components, `javafx.base`, modena and Ensemble are its work.
 
-jfx2web is developed with the help of AI (Claude Code). The code is under the Apache License 2.0. Three parts keep JavaFX's own licence, the GPL 2 with the Classpath exception: the CSS engine, the modena theme, and one file with a colour grid. They can be linked into a program under any licence.
+jfx2web is developed with the help of AI (Claude Code). The code is under the Apache License 2.0. Some parts keep JavaFX's own licence, the GPL 2 with the Classpath exception: the CSS engine, the modena theme, one file with a colour grid, and the generated declarations of what is missing. They can be linked into a program under any licence.
 
 It is one part of a larger idea: Java in places where it has not been yet. The other parts are on the page of [javafanboys](https://github.com/javafanboys).
 
