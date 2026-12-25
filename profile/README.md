@@ -21,8 +21,8 @@ jfx2web gives JavaFX's components and look to web pages. You write Java with Jav
 
 ## Small and fast
 
-- **[Hello world with a button](https://jfx2web.github.io/demos/hello-button.html):** 195 KB, or **74 KB compressed**. It is ready 0.55 seconds after the page is opened. The program itself starts in 85 ms.
-- **A typical Ensemble sample:** 280 KB, or about 100 KB compressed. It is ready after 0.8 to 1.9 seconds, of which 150 to 300 ms is the start.
+- **[Hello world with a button](https://jfx2web.github.io/demos/hello-button.html):** 195 KB, or **74 KB compressed**. It is ready 0.64 seconds after the page is opened. The program itself starts in 140 ms.
+- **A typical Ensemble sample:** 280 KB, or about 100 KB compressed. It is ready after 0.6 to 1.1 seconds, of which 110 to 500 ms is the start.
 - **Long lists:** a list with 100,000 rows opens in about 0.15 seconds. Only 18 row elements are in the page.
 
 JavaFX's properties, bindings and the modena look are included in these sizes. The times are first visits to the live site from a laptop, with nothing in the cache.
