@@ -21,8 +21,8 @@ jfx2web gives JavaFX's components and look to web pages. You write Java with Jav
 
 ## Small and fast
 
-- **[Hello world with a button](https://jfx2web.github.io/demos/hello-button.html):** 195 KB, or **74 KB compressed**. It is ready 0.64 seconds after the page is opened. The program itself starts in 140 ms.
-- **A typical Ensemble sample:** 280 KB, or about 100 KB compressed. It is ready after 0.6 to 1.1 seconds, of which 110 to 500 ms is the start.
+- **[Hello world with a button](https://jfx2web.github.io/demos/hello-button.html):** 206 KB, or **78 KB compressed**. It is ready 0.64 seconds after the page is opened. The program itself starts in 140 ms.
+- **A typical Ensemble sample:** 296 KB, or about 107 KB compressed. It is ready after 0.6 to 1.1 seconds, of which 110 to 500 ms is the start.
 - **Long lists:** a list with 100,000 rows opens in about 0.15 seconds. Only 18 row elements are in the page.
 
 JavaFX's properties, bindings and the modena look are included in these sizes. The times are first visits to the live site from a laptop, with nothing in the cache.
@@ -48,7 +48,7 @@ JavaFX's theme modena is written once in Java and printed twice: as CSS for the 
 <img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/gallery-dark.png" alt="The same page drawn from a dark base colour" width="49%">
 </p>
 
-**Other themes, as an experiment:** [AtlantaFX](https://github.com/mkpaz/atlantafx) 3.0.0 is JavaFX CSS, and jfx2web can convert that. 85 % of a theme's declarations are translated today, without code written for it. Some controls are not right yet, for example the radio buttons. [See it here.](https://jfx2web.github.io/atlantafx/)
+**Other themes, as an experiment:** [AtlantaFX](https://github.com/mkpaz/atlantafx) 3.0.0 is JavaFX CSS, and jfx2web can convert that. An app sets the theme as on the desktop, with `Application.setUserAgentStylesheet`; the build finds the stylesheet and converts it. 93 % of a theme's declarations are translated today. Some sizes still differ by a few pixels, and AtlantaFX's own extra controls are not there yet. [See it here.](https://jfx2web.github.io/atlantafx/)
 
 <p align="center"><img src="https://raw.githubusercontent.com/jfx2web/.github/main/profile/atlantafx.png" alt="The same controls in three AtlantaFX themes: Primer Light, Primer Dark and Dracula" width="820"></p>
 
@@ -72,7 +72,7 @@ A JavaFX control is then a small class: its HTML, its look, and JavaFX's own pro
 
 Your own components are written in the same way: [how to write one](https://github.com/jfx2web/jfx2web/blob/main/docs/write-a-component.md).
 
-The library has 623 checks that run in Chrome, with mouse and keyboard.
+The library has 644 checks that run in Chrome, with mouse and keyboard.
 
 ## Why it is small on purpose
 
